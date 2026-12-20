@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Events</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-image: url('https://www.shutterstock.com/image-photo/view-empty-studio-restaurant-decorated-260nw-671876635.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .event-button {
+            width: 250px;
+            height: 200px;
+            margin: 20px;
+            border: none;
+            background-size: cover;
+            background-position: center;
+            cursor: pointer;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            opacity: 0.8;
+        }
+
+        .home-button {
+            padding: 10px 20px;
+            background-color: #a5a8ab;
+            color: white;
+            border: none;
+            cursor: pointer;
+            position: absolute; /* Position relative to the viewport */
+            top: 10px;
+            right: 20px;
+            border-radius: 5px;
+        }
+
+       
+
+        .event-button.venue {
+            background-image: url('https://5.imimg.com/data5/ANDROID/Default/2020/11/PV/BM/AR/92038471/1605584500281-jpg.jpg');
+        }
+
+        .event-button.catering {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT20dRXhDadcZA0VybKfZ6JjJjJMTcU8sCoKQ&s');
+        }
+
+        .event-button.decor {
+            background-image: url('https://i.pinimg.com/736x/d0/3f/8f/d03f8fda1788601567d2863de94da4ea.jpg');
+        }
+
+        .event-button.photo {
+            background-image: url('https://5.imimg.com/data5/ANDROID/Default/2022/5/WY/SD/ZD/124919506/product-jpeg-500x500.jpg');
+        }
+    </style>
+</head>
+<body>
+    <button class="home-button" onclick="location.href='login.html'">Home</button>
+    <h1>Birthday Halls</h1>
+
+    <div class="container">
+        <button class="event-button venue" onclick="navigateTo('dob1.html')"></button>
+        <button class="event-button catering" onclick="navigateTo('dob2.html')"></button>
+        <button class="event-button decor" onclick="navigateTo('dob3.html')"></button>
+        <button class="event-button photo" onclick="navigateTo('dob4.html')"></button>
+    </div>
+
+    <script>
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    </script>
+</body>
+</html>

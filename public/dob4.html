@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Services Details</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #0fcfe8;
+            margin: 0;
+            padding: 20px;
+            background-image: url('https://img.weddingbazaar.com/shaadisaga_production/photos/pictures/005/441/366/new_medium/WhatsApp_Image_2022-11-30_at_11.04.39_AM_%282%29.jpeg?1669786913'); /* Replace with your image URL */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white; /* For better text visibility */
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 300px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+            color: black; /* make the text inside card as black */
+        }
+
+        .home-button, .register-button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        
+            top: 10px;
+        }
+
+        .register-button {
+            right: 10px;
+        }
+
+        .home-button:hover, .register-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <button class="home-button" onclick="location.href='birthday.html'">Wedding Halls</button>
+    <button class="register-button" onclick="location.href='registration.html'">Registration</button>
+    <div class="container">
+        <div class="card">
+            <h2>Venue Details</h2>
+            <p><strong>Venue Name:</strong> Seasons Stay</p>
+            <p><strong>Capacity:</strong> 700 guests</p>
+            <p><strong>Location:</strong> City Center, Main Street</p>
+            <p><strong>Rental Fee:</strong> $9000</p>
+            <p><strong>Amenities:</strong> AC, Sound System, Parking</p>
+        </div>
+
+        <div class="card">
+            <h2>Catering Charges</h2>
+            <p><strong>Catering Service:</strong> Deluxe Catering</p>
+            <p><strong>Per Plate:</strong> $70</p>
+            <p><strong>Menu Options:</strong> Vegetarian, Non-Vegetarian, Desserts</p>
+            <p><strong>Minimum Order:</strong> 800 plates</p>
+            <p><strong>Additional Charges:</strong> Service fee, setup fee</p>
+        </div>
+
+        <div class="card">
+            <h2>Sangeet Cost</h2>
+            <p><strong>Sangeet Event:</strong> Pre-Wedding Celebration</p>
+            <p><strong>Entertainment:</strong> DJ, Dance Performances</p>
+            <p><strong>Decorations:</strong> Stage setup, lighting</p>
+            <p><strong>Estimated Cost:</strong> $3000</p>
+            <p><strong>Additional Services:</strong> Choreography, MC</p>
+        </div>
+
+        <div class="card">
+            <h2>Photo and Video Charges</h2>
+            <p><strong>Photography Service:</strong> Wedding Photography</p>
+            <p><strong>Video Service:</strong> Wedding Videography</p>
+            <p><strong>Package Options:</strong> Standard, Premium, Deluxe</p>
+            <p><strong>Estimated Cost:</strong> $3500 - $5000</p>
+            <p><strong>Deliverables:</strong> Digital photos, edited video</p>
+        </div>
+    </div>
+    <script>
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    </script>
+</body>
+</html>
